@@ -1,0 +1,21 @@
+name: notte
+version: "1.0.0"
+description: "Use Notte cloud browser sessions through Hermes browser_exec."
+author: Leo
+license: MIT
+kind: backend
+requires_hermes: ">=0.23.6"
+provides_browser_providers:
+  - notte
+requires_env:
+  - name: NOTTE_API_KEY
+    description: "Notte API key for cloud browser sessions."
+    url: https://console.notte.cc/
+    secret: true
+optional_env:
+  - NOTTE_PROXIES
+  - NOTTE_MAX_DURATION_MINUTES
+  - NOTTE_IDLE_TIMEOUT_MINUTES
+  - NOTTE_API_URL
+python_dependencies:
+  - "httpx>=0.28,<1"
